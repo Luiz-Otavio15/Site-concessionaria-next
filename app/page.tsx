@@ -62,7 +62,9 @@ export default function Home() {
                   {/* formatarPreco transforma 100000 em "100.000". */}
                   R$ {formatarPreco(carro.valor)}
                 </span>
-                <span className="level-badge">Level {carro.level}</span>
+                {carro.level !== undefined ? (
+                  <span className="level-badge">Level {carro.level}</span>
+                ) : null}
               </div>
             </article>
           ))}

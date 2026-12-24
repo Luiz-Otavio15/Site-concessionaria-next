@@ -41,11 +41,13 @@ export type Carro = {
   id: string;
   modelo: string;
   valor: number;
+  // Opcional porque os carros novos podem usar os campos abaixo no lugar do level.
+  level?: number;
   descricao: string;
   imagem: string;
-  motor: string;
-  portaMalas: string;
-  assento: number;
+  motor?: string;
+  portaMalas?: string;
+  assento?: number;
 };
 
 export type Categoria = {
@@ -65,8 +67,8 @@ export const categorias: Categoria[] = [
     "carros": [
       {
         "id":"sedans-a3",
-        "modelo":"A3",
-        "valor":2,
+        "modelo":"A3 TFSI",
+        "valor":117900,
         "descricao":"Carro Sedan",
         "imagem":"/carros/sedans/Audi_A3_TFSI_1.png",
         "portaMalas":"140KG",

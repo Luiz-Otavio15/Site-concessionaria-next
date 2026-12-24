@@ -93,7 +93,11 @@ export default function TabelaCarros({ carros }: { carros: Carro[] }) {
                   <tr key={carro.id}>
                     <td>{carro.modelo}</td>
                     <td>
-                      <span className="level-badge">{carro.level}</span>
+                      {carro.level !== undefined ? (
+                        <span className="level-badge">{carro.level}</span>
+                      ) : (
+                        "-"
+                      )}
                     </td>
                     <td className="preco">{formatarPreco(carro.valor)}</td>
                   </tr>

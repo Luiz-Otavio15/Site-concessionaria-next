@@ -81,7 +81,9 @@ export default async function DetalhesCarro({ params }: CarroPageProps) {
           <p className="carro-detalhe-preco">
             R$ {formatarPreco(veiculo.valor)}
           </p>
-          <span className="level-badge">Level {veiculo.level}</span>
+          {veiculo.level !== undefined ? (
+            <span className="level-badge">Level {veiculo.level}</span>
+          ) : null}
         </div>
 
         <h2>Descrição</h2>

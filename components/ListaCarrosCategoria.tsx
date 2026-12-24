@@ -37,7 +37,9 @@ export default function ListaCarrosCategoria({
           {/* Preço e level ficam lado a lado por causa da classe carro-meta. */}
           <div className="carro-meta">
             <span className="carro-valor">R$ {formatarPreco(carro.valor)}</span>
-            <span className="level-badge">Level {carro.level}</span>
+            {carro.level !== undefined ? (
+              <span className="level-badge">Level {carro.level}</span>
+            ) : null}
           </div>
 
           {/* Só mostra a descrição se ela não estiver vazia. */}
