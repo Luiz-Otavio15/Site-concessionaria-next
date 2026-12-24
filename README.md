@@ -20,7 +20,50 @@ npm run build
 ```
 
 Os arquivos prontos ficam na pasta `out/`. É só publicar essa pasta em qualquer
-hospedagem estática (Netlify, Vercel, GitHub Pages etc.).
+hospedagem estática (Netlify, Vercel, Cloudflare Pages, GitHub Pages etc.).
+
+## Hospedagem grátis
+
+### GitHub Pages (já configurado)
+
+O projeto já tem o workflow `.github/workflows/deploy-pages.yml`, que monta o
+site e publica a pasta `out/` no GitHub Pages sempre que houver push na branch
+`main`.
+
+1. Faça commit e push do projeto para o GitHub.
+2. No repositório, abra **Settings → Pages**.
+3. Em **Build and deployment → Source**, escolha **GitHub Actions** (não
+   escolha "Deploy from a branch"; esse modo publica o README, não o site).
+4. Abra a aba **Actions** e espere o workflow **Publicar site no GitHub Pages**
+   ficar verde.
+5. O site fica em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
+
+O workflow aproveita o endereço do Pages para definir a variável
+`NEXT_PUBLIC_BASE_PATH` (ex.: `/Site-concessionaria-next`). Com isso, links,
+CSS, JavaScript e imagens funcionam mesmo o site estando dentro de uma
+subpasta. O `next.config.ts` lê essa variável e `lib/caminhos.ts` coloca o
+mesmo prefixo nas imagens de `public/`.
+
+Se um dia trocar para um domínio próprio ou para um repositório
+`SEU-USUARIO.github.io`, o próprio GitHub Pages informa o prefixo correto
+(vazio nesses casos) e o workflow continua funcionando.
+
+### Netlify, Vercel ou Cloudflare Pages
+
+Nessas opções o site fica na raiz do endereço, então não precisa de prefixo:
+
+- **Netlify:** importe o repositório, use o comando `npm run build` e a pasta
+  de publicação `out`.
+- **Vercel:** importe o repositório e deixe o build padrão (`npm run build`);
+  o Next.js com `output: "export"` gera a pasta `out`.
+- **Cloudflare Pages:** use o comando `npm run build` e a pasta de saída `out`.
+
+Também dá para testar a versão final no seu computador com:
+
+```bash
+npm run build
+npx serve out
+```
 
 ## Estrutura do projeto
 
@@ -51,13 +94,18 @@ data/
   catalogo.ts                Todos os carros e categorias ficam aqui
 
 lib/
+  caminhos.ts                Prefixo do GitHub Pages para imagens de public/
   formatar.ts                Funções de preço e busca
+
+.github/
+  workflows/deploy-pages.yml Build e publicação automática no GitHub Pages
 
 public/
   banners/                   Fotos do carrossel
   categorias/                Fotos das categorias
   carros/                    Fotos dos carros
   logo.webp                  Logo
+  .nojekyll                  Impede o GitHub Pages de ignorar a pasta _next
 ```
 
 ## Tailwind CSS

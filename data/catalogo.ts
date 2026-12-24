@@ -66,8 +66,8 @@ export const categorias: Categoria[] = [
       {
         "id":"sedans-a3",
         "modelo":"A3",
-        "valor":"",
-        "level":"0",
+        "valor":0,
+        "level":0,
         "descricao":"",
         "imagem":"",
       }

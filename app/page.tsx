@@ -3,6 +3,7 @@
 import ListaCategorias from "@/components/ListaCategorias";
 import Slider from "@/components/Slider";
 import { categorias, destaques } from "@/data/catalogo";
+import { caminhoPublico } from "@/lib/caminhos";
 import { formatarPreco } from "@/lib/formatar";
 
 export default function Home() {
@@ -49,7 +50,11 @@ export default function Home() {
           {destaques.map((carro) => (
             <article key={carro.id} className="carro-card">
               <div className="carro-card-img">
-                <img src={carro.imagem} alt={carro.modelo} loading="lazy" />
+                <img
+                  src={caminhoPublico(carro.imagem)}
+                  alt={carro.modelo}
+                  loading="lazy"
+                />
               </div>
               <h3>{carro.modelo}</h3>
               <div className="carro-meta">
@@ -67,7 +72,7 @@ export default function Home() {
       {/* Logo grande exibido no fim da página inicial. */}
       <section className="foto-final">
         <img
-          src="/icon.png"
+          src={caminhoPublico("/icon.png")}
           alt="Logo DriveCrew"
           width={500}
           height={333}

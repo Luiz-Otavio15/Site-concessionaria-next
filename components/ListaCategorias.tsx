@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Categoria } from "@/data/catalogo";
+import { caminhoPublico } from "@/lib/caminhos";
 
 // Mostra apenas os cards das categorias recebidas.
 // Quem filtra é o componente BuscaCategorias; aqui cuidamos só da parte visual.
@@ -19,7 +20,11 @@ export default function ListaCategorias({
           className="categoria-card"
         >
           <span className="categoria-card-img">
-            <img src={categoria.imagem} alt={categoria.nome} loading="lazy" />
+            <img
+              src={caminhoPublico(categoria.imagem)}
+              alt={categoria.nome}
+              loading="lazy"
+            />
           </span>
           <h3>{categoria.nome}</h3>
           <span className="categoria-card-count">

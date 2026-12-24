@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { buscarCategoria, categorias } from "@/data/catalogo";
+import { caminhoPublico } from "@/lib/caminhos";
 import { formatarPreco } from "@/lib/formatar";
 
 // Parâmetros da URL: /carros/<categoria>/<carro>
@@ -69,7 +70,7 @@ export default async function DetalhesCarro({ params }: CarroPageProps) {
 
         <div className="carro-detalhe-img">
           <img
-            src={veiculo.imagem}
+            src={caminhoPublico(veiculo.imagem)}
             alt={veiculo.modelo}
             width={800}
             height={500}

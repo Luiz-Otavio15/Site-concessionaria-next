@@ -3,6 +3,7 @@
 import Link from "next/link";
 import MenuHamburguer from "@/components/MenuHamburguer";
 import ThemeToggle from "@/components/ThemeToggle";
+import { caminhoPublico } from "@/lib/caminhos";
 
 // Cabeçalho do site. Ele é chamado uma vez no layout e aparece em todas as páginas.
 export default function Navbar() {
@@ -18,7 +19,7 @@ export default function Navbar() {
         >
           {/* O caminho "/Street_Logo_03.png" representa o arquivo public/Street_Logo_03.png. */}
           <img
-            src="/Street_Logo_03.png"
+            src={caminhoPublico("/Street_Logo_03.png")}
             alt="Logo DriveCrew"
             width={500}
             height={333}

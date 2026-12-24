@@ -1,6 +1,7 @@
 "use client"; // Precisa rodar no navegador por causa do estado e do temporizador.
 
 import { useEffect, useState } from "react";
+import { caminhoPublico } from "@/lib/caminhos";
 
 // Fotos do carrossel da página inicial.
 // Os arquivos ficam em public/banners/ e são acessados começando com "/".
@@ -48,7 +49,7 @@ export default function Slider() {
         {banners.map((banner, i) => (
           <div key={banner.src} className="slide" aria-hidden={i !== indice}>
             <img
-              src={banner.src}
+              src={caminhoPublico(banner.src)}
               alt={banner.alt}
               loading={i === 0 ? "eager" : "lazy"}
               decoding="async"

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BuscaCarros from "@/components/BuscaCarros";
 import { buscarCategoria, categorias } from "@/data/catalogo";
+import { caminhoPublico } from "@/lib/caminhos";
 
 // Tipo dos parâmetros da URL. O nome "categoria" é o mesmo da pasta [categoria].
 // Exemplo: em /carros/antigos, params.categoria vale "antigos".
@@ -52,7 +53,7 @@ export default async function CategoriaPage({ params }: CategoriaPageProps) {
       <div className="categoria-destaque">
         <h1 className="categoria-titulo">{dados.nome}</h1>
         <img
-          src={dados.imagem}
+          src={caminhoPublico(dados.imagem)}
           alt={dados.nome}
           width={600}
           height={400}

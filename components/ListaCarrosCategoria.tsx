@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Carro } from "@/data/catalogo";
+import { caminhoPublico } from "@/lib/caminhos";
 import { formatarPreco } from "@/lib/formatar";
 
 // Mostra apenas os cards dos carros de uma categoria.
@@ -23,7 +24,11 @@ export default function ListaCarrosCategoria({
         >
           {/* Foto do carro. O caminho vem do campo "imagem" em data/catalogo.ts. */}
           <div className="carro-card-img">
-            <img src={carro.imagem} alt={carro.modelo} loading="lazy" />
+            <img
+              src={caminhoPublico(carro.imagem)}
+              alt={carro.modelo}
+              loading="lazy"
+            />
           </div>
 
           {/* Nome do carro */}
