@@ -81,10 +81,10 @@ export default async function DetalhesCarro({ params }: CarroPageProps) {
           <p className="carro-detalhe-preco">
             R$ {formatarPreco(veiculo.valor)}
           </p>
-          {veiculo.level !== undefined ? (
-            <span className="level-badge">Level {veiculo.level}</span>
-          ) : null}
+          
         </div>
+        <h2>Categoria</h2>
+        <p>{categoria || "Não existe categoria"}</p>
 
         <h2>Descrição</h2>
         <p>{veiculo.descricao || "Sem descrição cadastrada."}</p>
@@ -94,6 +94,9 @@ export default async function DetalhesCarro({ params }: CarroPageProps) {
 
         <h2>Porta-malas</h2>
         <p>{veiculo.portaMalas || "Informação não cadastrada."}</p>
+
+        <h2>Assentos</h2>
+        <p>{veiculo.assento || "Informação não cadastrada."}</p>
       </section>
     </main>
   );
