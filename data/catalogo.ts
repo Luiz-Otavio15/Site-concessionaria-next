@@ -70,7 +70,7 @@ export const categorias: Categoria[] = [
         "modelo":"A3 TFSI",
         "valor":117900,
         "descricao":"Carro Sedan",
-        "imagem":"/carros/sedans/Audi_A3_TFSI_1.png",
+        "imagem":"/carros/Sedans/Audi_A3_TFSI_1.png",
         "portaMalas":"140KG",
         "motor":"I4",
         "assento":5,
