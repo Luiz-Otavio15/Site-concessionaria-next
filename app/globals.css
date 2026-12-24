@@ -1,0 +1,1233 @@
+@import "tailwindcss";
+
+/* ============================================================
+   ESTILOS DO SITE
+   As variáveis abaixo guardam as cores e medidas principais.
+   Para mudar uma cor no site inteiro, altere o valor da variável.
+   As classes (ex.: .header, .carro-card) são usadas pelos componentes.
+   ============================================================ */
+
+
+.gradiente {
+    background: linear-gradient(
+        0deg in oklch,
+        oklch(76.53% 0.1575 52.90) 0.0%,
+        oklch(76.08% 0.1574 50.12) 3.2%,
+        oklch(75.47% 0.1580 46.36) 6.5%,
+        oklch(74.74% 0.1595 41.86) 9.7%,
+        oklch(73.93% 0.1624 36.90) 12.9%,
+        oklch(73.08% 0.1667 31.73) 16.1%,
+        oklch(72.23% 0.1725 26.61) 19.4%,
+        oklch(71.37% 0.1790 21.48) 22.6%,
+        oklch(70.47% 0.1875 15.90) 25.8%,
+        oklch(69.52% 0.1971 10.08) 29.0%,
+        oklch(68.55% 0.2070 4.26) 32.3%,
+        oklch(67.58% 0.2159 358.67) 35.5%,
+        oklch(66.62% 0.2231 353.52) 38.7%,
+        oklch(65.71% 0.2277 349.07) 41.9%,
+        oklch(64.88% 0.2310 345.36) 45.2%,
+        oklch(64.09% 0.2332 342.10) 48.4%,
+        oklch(63.26% 0.2342 338.97) 51.6%,
+        oklch(62.35% 0.2339 335.66) 54.8%,
+        oklch(61.28% 0.2323 331.84) 58.1%,
+        oklch(59.97% 0.2293 327.23) 61.3%,
+        oklch(58.26% 0.2237 321.83) 64.5%,
+        oklch(56.28% 0.2161 315.90) 67.7%,
+        oklch(54.25% 0.2076 309.70) 71.0%,
+        oklch(52.37% 0.1993 303.51) 74.2%,
+        oklch(50.87% 0.1922 297.60) 77.4%,
+        oklch(49.93% 0.1873 292.21) 80.6%,
+        oklch(49.62% 0.1844 286.89) 83.9%,
+        oklch(49.77% 0.1828 281.55) 87.1%,
+        oklch(50.21% 0.1820 276.44) 90.3%,
+        oklch(50.76% 0.1818 271.84) 93.5%,
+        oklch(51.27% 0.1817 267.98) 96.8%,
+        oklch(51.56% 0.1814 265.12) 100.0%
+    );
+}
+
+
+:root {
+  /* Cores do tema claro (padrão do site) */
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --ink: #1e1e1e;
+  --text: #333333;
+  --text-soft: #3a3a3a;
+  --muted: #5d6368;
+  --brand: #e33bb3;
+  --brand-dark: #078ea5;
+  --brand-soft: #e7f7fa;
+  --header: #111111;
+  --line: #e4e4e4;
+  --footer: #1e1e1e;
+
+  /* Cores de apoio: bordas, campos de busca, fotos e tabela */
+  --card-border: #e9e9e9;
+  --card-border-hover: #cdeef5;
+  --field-bg: #ebebeb;
+  --field-border: #d6d6d6;
+  --field-focus-bg: #ffffff;
+  --icon: #6b7176;
+  --placeholder: #7c8287;
+  --img-bg: #f1f3f4;
+  --table-wrap-border: #e6e6e6;
+  --table-head-bg: #f4f4f4;
+  --table-border: #e2e2e2;
+  --table-row-border: #efefef;
+  --table-zebra: #fbfcfc;
+  --table-hover: #f0fafc;
+
+  /* Medidas e sombras */
+  --radius: 14px;
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.1);
+
+  /* Avisa o navegador que os campos usam cores claras. */
+  color-scheme: light;
+
+  
+}
+
+/* Tema escuro: o ThemeToggle coloca data-theme="dark" no <html>.
+   Para mudar as cores do tema escuro, altere os valores deste bloco. */
+html[data-theme="dark"] {
+  --bg: #12151a;
+  --surface: #1b2027;
+  --ink: #f1f4f7;
+  --text: #d8dde3;
+  --text-soft: #c7ced6;
+  --muted: #9aa4ae;
+  --brand: #e33bb3;
+  --brand-dark: #3bc7df;
+  --brand-soft: #123840;
+  --header: #080a0d;
+  --line: #2d343e;
+  --footer: #080a0d;
+
+  --card-border: #2d343e;
+  --card-border-hover: #3c7c8c;
+  --field-bg: #252c35;
+  --field-border: #3a424d;
+  --field-focus-bg: #2b333e;
+  --icon: #9aa4ae;
+  --placeholder: #8a94a0;
+  --img-bg: #262c34;
+  --table-wrap-border: #2d343e;
+  --table-head-bg: #242a32;
+  --table-border: #343c47;
+  --table-row-border: #2a313a;
+  --table-zebra: #20252c;
+  --table-hover: #1b3440;
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.5);
+
+  /* Avisa o navegador que os campos agora usam cores escuras. */
+  color-scheme: dark;
+}
+
+/* Remove margens e espaçamentos que o navegador coloca por padrão. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Corpo em coluna: o conteúdo ocupa o meio e o rodapé fica sempre no fim. */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+img {
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.site-main {
+  flex: 1;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Header ---------- */
+.header {
+  background: var(--header);
+  color: #ffffff;
+  padding: 14px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+  z-index: 10;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo {
+  width: 112px;
+  height: auto;
+  animation: piscar 3s infinite;
+}
+
+.logo {
+  color: var(--brand);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+@keyframes piscar {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-logo {
+    animation: none;
+  }
+}
+
+.header-acoes {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* ---------- Menu hambúrguer ---------- */
+/* O botão com três barras fica no cabeçalho e abre o painel de links. */
+.menu-hamburguer {
+  display: flex;
+  align-items: center;
+}
+
+/* Botão quadrado com cantos arredondados que fica no cabeçalho. */
+.menu-hamburguer-botao {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.menu-hamburguer-botao:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+/* Três barras brancas: uma no span e duas nos pseudo-elementos. */
+.menu-hamburguer-barras {
+  position: relative;
+  display: block;
+  width: 20px;
+  height: 2px;
+  border-radius: 999px;
+  background: #ffffff;
+  transition: background-color 0.2s ease;
+}
+
+.menu-hamburguer-barras::before,
+.menu-hamburguer-barras::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 20px;
+  height: 2px;
+  border-radius: 999px;
+  background: #ffffff;
+  transition:
+    top 0.25s ease,
+    transform 0.25s ease;
+}
+
+.menu-hamburguer-barras::before {
+  top: -6px;
+}
+
+.menu-hamburguer-barras::after {
+  top: 6px;
+}
+
+/* Com o menu aberto, a barra do meio some e as outras duas formam um X. */
+.menu-hamburguer.aberto .menu-hamburguer-barras {
+  background-color: transparent;
+}
+
+.menu-hamburguer.aberto .menu-hamburguer-barras::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.menu-hamburguer.aberto .menu-hamburguer-barras::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+.menu-hamburguer-botao:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.9);
+  outline-offset: 3px;
+}
+
+/* Painel com os links: abre logo abaixo do cabeçalho, como nas marcas RAM/Fiat.
+   O top: 100% começa no fim do cabeçalho e a altura usa o resto da tela. */
+.menu-hamburguer-itens {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: calc(100vh - 100%);
+  height: calc(100dvh - 100%);
+  padding: clamp(16px, 4vh, 44px) clamp(20px, 5vw, 56px) 36px;
+  overflow-y: auto;
+  list-style: none;
+  border-top: 1px solid var(--card-border);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-12px);
+  transition:
+    opacity 0.22s ease,
+    transform 0.22s ease,
+    visibility 0s linear 0.22s;
+}
+
+/* Quando o componente ganha a classe "aberto", o painel aparece. */
+.menu-hamburguer.aberto .menu-hamburguer-itens {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition:
+    opacity 0.22s ease,
+    transform 0.22s ease,
+    visibility 0s linear 0s;
+}
+
+/* Limita a largura dos links e centraliza a lista em telas grandes. */
+.menu-hamburguer-itens li {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Cada link é uma linha grande, com número na esquerda e seta na direita. */
+.menu-hamburguer-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: clamp(14px, 2.4vh, 22px) 4px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: clamp(24px, 4vw, 40px);
+  font-weight: 700;
+  line-height: 1.1;
+  transition:
+    color 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.menu-hamburguer-link:hover {
+  padding-left: 12px;
+  color: var(--brand-dark);
+}
+
+.menu-hamburguer-numero {
+  flex: none;
+  width: 30px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.menu-hamburguer-texto {
+  flex: 1;
+}
+
+.menu-hamburguer-seta {
+  flex: none;
+  color: var(--muted);
+  font-size: 0.7em;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.menu-hamburguer-link:hover .menu-hamburguer-seta {
+  color: var(--brand-dark);
+  transform: translateX(6px);
+}
+
+/* ---------- Switch de tema claro/escuro ---------- */
+.tema-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+/* O input é escondido, mas continua funcionando para clique e teclado. */
+.tema-switch input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tema-switch-trilho {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.22);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.tema-switch-bolinha {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+/* Quando o input está marcado, o trilho muda de cor e a bolinha vai para a direita. */
+.tema-switch input:checked + .tema-switch-trilho {
+  background: #078ea5;
+  border-color: #3cc4dd;
+}
+
+.tema-switch input:checked + .tema-switch-trilho .tema-switch-bolinha {
+  transform: translateX(20px);
+}
+
+/* Mostra apenas uma palavra: "Claro" quando desmarcado, "Escuro" quando marcado. */
+.tema-switch-texto-escuro {
+  display: none;
+}
+
+.tema-switch input:checked ~ .tema-switch-texto-claro {
+  display: none;
+}
+
+.tema-switch input:checked ~ .tema-switch-texto-escuro {
+  display: inline;
+}
+
+/* Contorno visível quando o usuário navega pelo teclado (Tab). */
+.tema-switch input:focus-visible + .tema-switch-trilho {
+  outline: 3px solid rgba(12, 178, 207, 0.55);
+  outline-offset: 2px;
+}
+
+.brand:focus-visible,
+.menu-hamburguer-link:focus-visible,
+.categoria-card:focus-visible,
+.carro-card:focus-visible,
+.voltar-link:focus-visible,
+.slider-btn:focus-visible,
+.slider-dot:focus-visible {
+  outline: 3px solid rgba(12, 178, 207, 0.55);
+  outline-offset: 2px;
+}
+
+/* ---------- Slider ---------- */
+.slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #111;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  height: clamp(220px, 46vw, 600px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.slider-btn:hover {
+  background: var(--brand);
+}
+
+.slider-btn.prev {
+  left: 14px;
+}
+
+.slider-btn.next {
+  right: 14px;
+}
+
+.slider-dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.slider-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    width 0.2s ease;
+}
+
+.slider-dot:hover {
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.slider-dot.active {
+  width: 26px;
+  background: var(--brand);
+}
+
+/* ---------- Home: descrição ---------- */
+.descricao {
+  background: var(--surface);
+  color: var(--ink);
+  padding: 64px 20px;
+  text-align: center;
+}
+
+.descricao h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--ink);
+}
+
+.descricao p {
+  max-width: 900px;
+  margin: 0 auto 16px;
+  color: var(--text-soft);
+  line-height: 1.75;
+}
+
+.frases {
+  margin-top: 28px;
+}
+
+.descricao .frases p,
+.frases-secao p {
+  max-width: 760px;
+  margin: 6px auto;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ---------- Seções e grids ---------- */
+.secao {
+  padding: 64px 20px;
+  text-align: center;
+}
+
+.secao-clara {
+  background: var(--surface);
+}
+
+.secao-titulo {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 32px;
+}
+
+.secao-topo {
+  padding: 44px 20px 0;
+  text-align: center;
+}
+
+.secao-topo .search {
+  margin-bottom: 32px;
+}
+
+.busca-topo {
+  padding: 40px 20px 0;
+}
+
+.secao-lista {
+  padding-top: 32px;
+}
+
+.frases-secao {
+  padding: 40px 20px 56px;
+  text-align: center;
+}
+
+/* Grade dos cards: cria colunas automáticas e quebra para a linha de baixo. */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.vazio {
+  padding: 40px 16px;
+  color: var(--muted);
+  font-size: 16px;
+  text-align: center;
+}
+
+/* ---------- Cards de categoria ---------- */
+.categoria-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.categoria-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--card-border-hover);
+}
+
+.categoria-card-img {
+  width: 100%;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.categoria-card-img img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.categoria-card:hover .categoria-card-img img {
+  transform: scale(1.07);
+}
+
+.categoria-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.categoria-card-count {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ---------- Busca e filtros ---------- */
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(440px, 100%);
+  margin: 0 auto;
+  padding: 6px 8px 6px 18px;
+  background: var(--field-bg);
+  border: 1px solid var(--field-border);
+  border-radius: 999px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.search:focus-within {
+  border-color: var(--brand);
+  background: var(--field-focus-bg);
+  box-shadow: 0 0 0 4px rgba(12, 178, 207, 0.14);
+}
+
+.search-icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--icon);
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.search input::placeholder {
+  color: var(--placeholder);
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.select-level {
+  height: 58px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid var(--field-border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 15px;
+  cursor: pointer;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.select-level:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 4px rgba(12, 178, 207, 0.14);
+}
+
+/* ---------- Página de categoria ---------- */
+.categoria-destaque {
+  width: min(340px, calc(100% - 40px));
+  margin: 40px auto 0;
+  padding: 22px 22px 18px;
+  background: var(--surface);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.categoria-titulo {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+.categoria-destaque img {
+  max-width: 100%;
+  max-height: 150px;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* ---------- Cards de carro ---------- */
+/* Cada card é uma coluna: foto em cima e informações embaixo. */
+.carro-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.carro-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--card-border-hover);
+}
+
+.carro-card-img {
+  height: 168px;
+  border-radius: 10px;
+  background: var(--img-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.carro-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.carro-card:hover .carro-card-img img {
+  transform: scale(1.05);
+}
+
+.carro-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.carro-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.carro-valor {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--brand-dark);
+  white-space: nowrap;
+}
+
+.level-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.carro-descricao {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* ---------- Página de detalhes do carro ---------- */
+.carro-detalhe {
+  width: min(860px, calc(100% - 40px));
+  margin: 40px auto 64px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.voltar-link {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--brand-dark);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.voltar-link:hover {
+  text-decoration: underline;
+}
+
+.carro-detalhe-titulo {
+  margin-bottom: 18px;
+  color: var(--ink);
+  font-size: 28px;
+}
+
+.carro-detalhe-img {
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--img-bg);
+}
+
+.carro-detalhe-img img {
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+  object-fit: cover;
+}
+
+.carro-detalhe-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.carro-detalhe-preco {
+  color: var(--brand-dark);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.carro-detalhe h2 {
+  margin: 18px 0 6px;
+  color: var(--ink);
+  font-size: 18px;
+}
+
+.carro-detalhe p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ---------- Logo no fim da home ---------- */
+.foto-final {
+  background: var(--surface);
+  padding: 64px 20px;
+  text-align: center;
+}
+
+.foto-final img {
+  width: min(400px, 80vw);
+  height: auto;
+  margin: 0 auto;
+}
+
+/* ---------- Tabela ---------- */
+.tabela-topo {
+  padding: 44px 20px 0;
+  text-align: center;
+}
+
+.tabela-topo .secao-titulo {
+  margin-bottom: 22px;
+}
+
+.tabela-wrap {
+  max-width: 1120px;
+  margin: 26px auto 64px;
+  padding: 0 20px;
+}
+
+.tabela-contagem {
+  text-align: right;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.tabela-scroll {
+  overflow-x: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--table-wrap-border);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.tabela {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+}
+
+.tabela th {
+  background: var(--table-head-bg);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--table-border);
+  white-space: nowrap;
+}
+
+.tabela th:nth-child(2),
+.tabela td:nth-child(2) {
+  text-align: center;
+  width: 120px;
+}
+
+.tabela th:nth-child(3),
+.tabela td:nth-child(3) {
+  text-align: right;
+  width: 180px;
+}
+
+.tabela td {
+  padding: 11px 18px;
+  border-bottom: 1px solid var(--table-row-border);
+  font-size: 14.5px;
+  color: var(--text);
+}
+
+.tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabela tbody tr:nth-child(even) {
+  background: var(--table-zebra);
+}
+
+.tabela tbody tr:hover {
+  background: var(--table-hover);
+}
+
+.tabela .preco {
+  font-weight: 700;
+  color: var(--brand-dark);
+  white-space: nowrap;
+}
+
+.tabela .tabela-vazia {
+  text-align: center;
+  color: var(--muted);
+  padding: 36px 18px;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background: var(--footer);
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footer p {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 700px) {
+  .header {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 10px;
+  }
+
+  .brand {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .brand-logo {
+    width: 86px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  /* No celular o switch de tema e o menu ficam lado a lado, centralizados. */
+  .header-acoes {
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .menu-hamburguer-botao {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* No celular os links do menu ficam um pouco menores e com menos espaço. */
+  .menu-hamburguer-itens {
+    padding: 20px 18px 32px;
+  }
+
+  .menu-hamburguer-link {
+    gap: 12px;
+    padding: 16px 2px;
+    font-size: 24px;
+  }
+
+  .menu-hamburguer-numero {
+    width: 24px;
+    font-size: 11px;
+  }
+
+  .slide {
+    height: clamp(180px, 52vw, 420px);
+  }
+
+  .slider-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+
+  .slider-btn.prev {
+    left: 8px;
+  }
+
+  .slider-btn.next {
+    right: 8px;
+  }
+
+  .descricao,
+  .secao {
+    padding: 48px 16px;
+  }
+
+  .secao-titulo,
+  .descricao h2 {
+    font-size: 24px;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+  }
+
+  .tabela-topo {
+    padding: 32px 16px 0;
+  }
+
+  .tabela-wrap {
+    padding: 0 12px;
+    margin-bottom: 44px;
+  }
+
+  .select-level {
+    width: 100%;
+    max-width: 440px;
+  }
+
+  .categoria-destaque {
+    margin-top: 28px;
+  }
+
+  .carro-detalhe {
+    width: calc(100% - 24px);
+    margin: 24px auto 44px;
+    padding: 20px;
+  }
+
+  .carro-detalhe-titulo {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 420px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
