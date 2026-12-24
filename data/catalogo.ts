@@ -41,11 +41,11 @@ export type Carro = {
   id: string;
   modelo: string;
   valor: number;
-  level: number;
   descricao: string;
   imagem: string;
-  motor?: string;
-  portaMalas?: string;
+  motor: string;
+  portaMalas: string;
+  assento: number;
 };
 
 export type Categoria = {
@@ -66,11 +66,13 @@ export const categorias: Categoria[] = [
       {
         "id":"sedans-a3",
         "modelo":"A3",
-        "valor":0,
-        "level":0,
-        "descricao":"",
-        "imagem":"",
-      }
+        "valor":2,
+        "descricao":"Carro Sedan",
+        "imagem":"/carros/sedans/Audi_A3_TFSI_1.png",
+        "portaMalas":"140KG",
+        "motor":"I4",
+        "assento":5,
+      },
     ]
   },
   {
