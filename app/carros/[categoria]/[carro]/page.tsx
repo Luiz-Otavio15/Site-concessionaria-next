@@ -61,7 +61,7 @@ export default async function DetalhesCarro({ params }: CarroPageProps) {
         <Link
           href={`/carros/${dadosCategoria.slug}`}
           prefetch={false}
-          className="voltar-link"
+          className="voltar-link-detalhes"
         >
           ← Voltar para {dadosCategoria.nome}
         </Link>
@@ -84,7 +84,7 @@ export default async function DetalhesCarro({ params }: CarroPageProps) {
           
         </div>
         <h2>Categoria</h2>
-        <p>{categoria || "Não existe categoria"}</p>
+        <p>{dadosCategoria.nome || "Não existe categoria"}</p>
 
         <h2>Descrição</h2>
         <p>{veiculo.descricao || "Sem descrição cadastrada."}</p>

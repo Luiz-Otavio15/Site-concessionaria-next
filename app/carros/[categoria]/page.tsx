@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import BuscaCarros from "@/components/BuscaCarros";
 import { buscarCategoria, categorias } from "@/data/catalogo";
@@ -50,6 +51,8 @@ export default async function CategoriaPage({ params }: CategoriaPageProps) {
   return (
     <main className="site-main">
       {/* Topo da página: nome e foto da categoria */}
+      
+      
       <div className="categoria-destaque">
         <h1 className="categoria-titulo">{dados.nome}</h1>
         <img
@@ -58,6 +61,10 @@ export default async function CategoriaPage({ params }: CategoriaPageProps) {
           width={600}
           height={400}
         />
+        <br/>
+        <Link href="/telacarros" className="voltar-link">
+        ← Voltar para categorias
+        </Link>
       </div>
 
       {/* Envia a lista de carros da categoria e o slug para o componente de busca. */}

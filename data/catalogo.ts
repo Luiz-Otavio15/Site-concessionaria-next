@@ -244,8 +244,414 @@ export const categorias: Categoria[] = [
       },
     ]
   },
-  
-  
+  {
+    "slug": "compactos",
+    "nome": "Compactos",
+    "imagem": "/categorias/compacto.png",
+    "carros": [
+      {
+        "id":"compacto-astra",
+        "modelo":"Declasse Astra Sport 99 ",
+        "valor":26000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Astra_99_Sport.png",
+        "portaMalas":"27KG",
+        "motor":"I4",
+        "assento":5,
+      },
+      {
+        "id":"compacto-120i",
+        "modelo":"Ubermacht 120i ",
+        "valor":153990,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/BMW_120i.png",
+        "portaMalas":"36KG",
+        "motor":"I4",
+        "assento":5,
+      },
+      {
+        "id":"compacto-cupra",
+        "modelo":"Obey Leon Cupra Diesel",
+        "valor":82000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Cupra.png",
+        "portaMalas":"38KG",
+        "motor":"I6",
+        "assento":5
+      },
+      {
+        "id":"compacto-500",
+        "modelo":"Friat 500 Abarth",
+        "valor":129000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Fiat_500.png",
+        "portaMalas":"20KG",
+        "motor":"I4",
+        "assento":4
+      },
+      {
+        "id":"compacto-fuscatsi",
+        "modelo":"BF Fusca TSI",
+        "valor":121990,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Fusca_TSi.png",
+        "portaMalas":"31KG",
+        "motor":"I4",
+        "assento":4
+      },
+      {
+        "id":"compacto-golg4",
+        "modelo":"BF Gol G4 Rallye",
+        "valor":46000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Gol_G4_Rallye.png",
+        "portaMalas":"28KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-golfmk7",
+        "modelo":"BF Golf GTI MK7",
+        "valor":193990,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Golf_GTI_MK7.png",
+        "portaMalas":"38KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-golfmk4",
+        "modelo":"BF Golf GTI MK4",
+        "valor":122500,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Golf_MK4_GTi.png",
+        "portaMalas":"33KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-golfsportline",
+        "modelo":"BF Golf Sportline",
+        "valor":45000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Golf_Sportline.png",
+        "portaMalas":"33KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-golftsi",
+        "modelo":"BF Golf TSI",
+        "valor":78000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Golf_TSi.png",
+        "portaMalas":"38KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-hb20",
+        "modelo":"Schyster HB20 2024",
+        "valor":67990,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Hyundai_HB20.png",
+        "portaMalas":"30KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-i30",
+        "modelo":"Karin I30",
+        "valor":35000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Hyundai_I30.png",
+        "portaMalas":"37KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-mini-cooper",
+        "modelo":"Weeny Mini Cooper",
+        "valor":160000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Mini_Cooper.png",
+        "portaMalas":"20KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-onix23",
+        "modelo":"Declasse Onix 2023",
+        "valor":74000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Onix_2023.png",
+        "portaMalas":"28KG",
+        "motor":"I3",
+        "assento":5
+      },
+      {
+        "id":"compacto-208",
+        "modelo":"Troupe 208 GT",
+        "valor":72550,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Peugeot_208_GT.png",
+        "portaMalas":"26KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-gts",
+        "modelo":"BF Polo GTS",
+        "valor":101590,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Polo_GTS.png",
+        "portaMalas":"30KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-highline",
+        "modelo":"BF Polo Highline",
+        "valor":105000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Polo_Highline.png",
+        "portaMalas":"30KG",
+        "motor":"I3",
+        "assento":5
+      },
+      {
+        "id":"compacto-sanderors",
+        "modelo":"Schyster Sandero RS",
+        "valor":72900,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Sandero_RS.png",
+        "portaMalas":"32KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-stilo",
+        "modelo":"Friat Stilo",
+        "valor":31990,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Stilo.png",
+        "portaMalas":"38KG",
+        "motor":"I4",
+        "assento":5
+      },
+      {
+        "id":"compacto-up",
+        "modelo":"BF Up TSI",
+        "valor":77000,
+        "descricao":"Carro Compacto",
+        "imagem":"/carros/Compactos/Up_TSi.png",
+        "portaMalas":"25KG",
+        "motor":"I3",
+        "assento":4
+      },
+    ]
+  },
+  {
+    "slug":"esportivos",
+    "nome":"Esportivos",
+    "imagem":"/categorias/esportivos.png",
+    "carros":[
+      {
+        "id":"esportivos-911",
+        "modelo":"Pfister 911 992 GTS 25 ",
+        "valor":1739990,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/911_992_GTS_25.png",
+        "portaMalas":"14KG",
+        "motor":"Boxer 6cc",
+        "assento":2,
+      },
+      {
+        "id":"esportivos-amggt",
+        "modelo":"Benefactor AMG GT 63 S 4MATIC+ ",
+        "valor":899890,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/AMG_GT_63_S_4MATIC+.png",
+        "portaMalas":"33KG",
+        "motor":"V8",
+        "assento":5,
+      },
+      {
+        "id":"esportivos-rs3",
+        "modelo":"Obey RS3 2018 Sportback ",
+        "valor":337590,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/Audi_RS3_Sportback.png",
+        "portaMalas":"20KG",
+        "motor":"I5",
+        "assento":5,
+      },
+      {
+        "id":"esportivos-rs5",
+        "modelo":"Obey RS5 Sportback 2027",
+        "valor":733590,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/Audi_RS5_Sportback.png",
+        "portaMalas":"33KG",
+        "motor":"I5",
+        "assento":5,
+      },
+      {
+        "id":"esportivos-m3e46",
+        "modelo":"Ubermacht M3 E46 2003",
+        "valor":157000,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/BMW_E46.png",
+        "portaMalas":"41KG",
+        "motor":"I6",
+        "assento":5,
+      },
+      {
+        "id":"esportivos-m3e92",
+        "modelo":"Ubermacht M3 E92",
+        "valor":570890,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/BMW_M3_E92.png",
+        "portaMalas":"0KG > No sistema da concessionaria, não aparece a quantidade de kg do carro!",
+        "motor":"V8",
+        "assento":5,
+      },
+      {
+        "id":"esportivos-z4",
+        "modelo":"Ubermacht Z4 2012",
+        "valor":250000,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/BMW_Z4.png",
+        "portaMalas":"22KG",
+        "motor":"I4",
+        "assento":2,
+      },
+      {
+        "id":"esportivos-c7",
+        "modelo":"Invetero Corvette C7 Stingray",
+        "valor":780990,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/Corvette_C7.png",
+        "portaMalas":"45KG",
+        "motor":"V8",
+        "assento":2,
+      },
+      {
+        "id":"esportivos-f430",
+        "modelo":"Grotti F430",
+        "valor":1889900,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/F430.png",
+        "portaMalas":"25KG",
+        "motor":"V8",
+        "assento":2,
+      },
+      {
+        "id":"esportivos-718s",
+        "modelo":"Pfister 718 Boxster S",
+        "valor":389900,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/Porsche_Boxster.png",
+        "portaMalas":"27KG",
+        "motor":"Boxer 4cc",
+        "assento":2,
+      },
+      {
+        "id":"esportivos-s2000",
+        "modelo":"Dinka Honda S2000",
+        "valor":345500,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/S2000.png",
+        "portaMalas":"16KG",
+        "motor":"I4",
+        "assento":2,
+      },
+      {
+        "id":"esportivos-wrx",
+        "modelo":"Karin WRX STI 2010",
+        "valor":277900,
+        "descricao":"Carro Esportivos",
+        "imagem":"/carros/Esportivos/Subaru_WRX_STi.png",
+        "portaMalas":"31KG",
+        "motor":"Boxer 4cc",
+        "assento":5,
+      }
+    ]
+  },
+  {
+    "slug":"muscle",
+    "nome":"Muscle",
+    "imagem":"/categorias/muscle.png",
+    "carros":[
+      {
+        "id":"muscle-camaro",
+        "modelo":"Declasse Camaro 2012",
+        "valor":237990,
+        "descricao":"Carro Muscle",
+        "imagem":"/carros/Muscle/Camaro.png",
+        "portaMalas":"38KG",
+        "motor":"V8",
+        "assento":4,
+      },
+    ]
+  },
+  {
+    "slug":"suv",
+    "nome":"Suv",
+    "imagem":"/categorias/suv.png",
+    "carros":[
+      {
+        "id":"suv-sw4",
+        "modelo":"Karin SW4 2022 Diesel",
+        "valor":254900,
+        "descricao":"Carro Suv",
+        "imagem":"/carros/Suv/Hilux_SW4.png",
+        "portaMalas":"90KG",
+        "motor":"I4",
+        "assento":7,
+      },
+      {
+        "id":"suv-nivus",
+        "modelo":"BF Nivus 2024",
+        "valor":135000,
+        "descricao":"Carro Suv",
+        "imagem":"/carros/Suv/Nivus_2024.png",
+        "portaMalas":"41KG",
+        "motor":"I4",
+        "assento":5,
+      },
+      {
+        "id":"suv-tera",
+        "modelo":"BF Tera 2025",
+        "valor":135000,
+        "descricao":"Carro Suv",
+        "imagem":"/carros/Suv/Tera.png",
+        "portaMalas":"44KG",
+        "motor":"I4",
+        "assento":5,
+      },
+      {
+        "id":"suv-tiguan",
+        "modelo":"BF Tiguan 2026",
+        "valor":289900,
+        "descricao":"Carro Suv",
+        "imagem":"/carros/Suv/Tiguan.png",
+        "portaMalas":"65KG",
+        "motor":"I4",
+        "assento":5,
+      },
+      {
+        "id":"suv-velar",
+        "modelo":"Gallivanter Velar P400 2024",
+        "valor":477390,
+        "descricao":"Carro Suv",
+        "imagem":"/carros/Suv/Velar_P400.png",
+        "portaMalas":"62KG",
+        "motor":"I4",
+        "assento":5,
+      },
+    ]
+  }
   
 ];
 
@@ -256,12 +662,7 @@ export const todosOsCarros: Carro[] = categorias.flatMap(
 
 // Carros que aparecem na seção "Alguns modelos" da página inicial.
 const idsDestaques = [
-  "importados-03", // Civic Type R EK9
-  "antigos-18", // Uno turbo 1996
-  "premium-16", // Supra A90
-  "importados-29", // Skyline R34
-  "muscle-01", // Camaro ZL1
-  "super-03", // Gallardo
+  "coupe-civicsi14"
 ];
 
 export const destaques: Carro[] = idsDestaques.flatMap((id) =>

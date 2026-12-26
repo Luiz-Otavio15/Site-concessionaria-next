@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import InlineScript from "@/components/InlineScript";
 import Navbar from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -35,8 +36,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     // suppressHydrationWarning evita aviso porque o script acima muda o <html>.
     <html lang="pt-BR" suppressHydrationWarning>
       <head>
-        {/* dangerouslySetInnerHTML é usado para inserir o script como texto. */}
-        <script dangerouslySetInnerHTML={{ __html: scriptTema }} />
+        {/* Script inline para aplicar o tema antes da página aparecer, sem aviso do React. */}
+        <InlineScript html={scriptTema} />
       </head>
       <body>
         {/* Cabeçalho e rodapé ficam fora de "children" para aparecerem em todas as páginas. */}
