@@ -955,7 +955,6 @@ select {
 .carro-detalhe-img img {
   width: 100%;
   height: auto;
-  max-height: 460px;
   object-fit: cover;
 }
 
