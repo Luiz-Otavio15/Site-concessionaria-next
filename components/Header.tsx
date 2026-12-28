@@ -18,7 +18,7 @@ export default function Navbar() {
         >
           {/* O caminho "/Street_Logo_03.png" representa o arquivo public/Street_Logo_03.png. */}
           <img
-            src={caminhoPublico("/Street_Logo_03.png")}
+            src={caminhoPublico("/Street_Motors_03.png")}
             alt="Logo DriveCrew"
             width={500}
             height={333}
@@ -27,7 +27,7 @@ export default function Navbar() {
         </Link>
 
         {/* Nome escrito ao lado do logo. */}
-        <span className="logo">Concessionária</span>
+        <span className="logo">Street Motors</span>
 
         {/* Switch de tema e botão do menu hambúrguer no lado direito. */}
         <div className="header-acoes">
