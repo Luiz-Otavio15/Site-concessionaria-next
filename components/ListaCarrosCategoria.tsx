@@ -20,7 +20,7 @@ export default function ListaCarrosCategoria({
           key={carro.id}
           href={`/carros/${categoria}/${carro.id}`}
           prefetch={false}
-          className="carro-card"
+          className="carro-card efeito-vidro"
         >
           {/* Foto do carro. O caminho vem do campo "imagem" em data/catalogo.ts. */}
           <div className="carro-card-img">

@@ -21,7 +21,7 @@ export default function Home() {
       <section className="descricao" id="descricao">
         <h2>Descrição</h2>
         <p>
-          A Drive Crew é uma concessionária especializada em carros novos,
+          A Street motors concessionária especializada em carros novos,
           criada para atender todos os perfis de motoristas. Desde modelos
           ideais para iniciantes, passando pelos intermediários, até máquinas
           esportivas e superesportivas, nossa missão é oferecer desempenho,
@@ -48,7 +48,7 @@ export default function Home() {
         <h2 className="secao-titulo">Alguns modelos</h2>
         <div className="cards-grid">
           {destaques.map((carro) => (
-            <article key={carro.id} className="carro-card">
+            <article key={carro.id} className="carro-card efeito-vidro">
               <div className="carro-card-img">
                 <img
                   src={caminhoPublico(carro.imagem)}

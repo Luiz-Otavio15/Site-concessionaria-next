@@ -3,18 +3,18 @@
 import { useMemo, useState } from "react";
 import CampoPesquisa from "@/components/CampoPesquisa";
 import { formatarPreco, normalizarTexto } from "@/lib/formatar";
-import type { Carro } from "@/data/catalogo";
+import type { CarroComCategoria } from "@/data/catalogo";
 
 // Cria a lista [0, 1, 2, ..., 12] para montar as opções do filtro de level.
-const levels = Array.from({ length: 13 }, (_, i) => i);
+
 
 // Recebe todos os carros e mostra a tabela com busca e filtro de level.
-export default function TabelaCarros({ carros }: { carros: Carro[] }) {
+export default function TabelaCarros({ carros }: { carros: CarroComCategoria[] }) {
   // Texto digitado na busca.
   const [busca, setBusca] = useState("");
   // Level escolhido no <select>. String vazia "" significa "Todos os Levels".
   const [level, setLevel] = useState("");
-
+  const [categoriaSelecionada, setCategoriaSelecionada] = useState("");
   // Filtra a lista juntando as duas condições: nome e level.
   const filtrados = useMemo(() => {
     const termo = normalizarTexto(busca.trim());
@@ -24,10 +24,19 @@ export default function TabelaCarros({ carros }: { carros: Carro[] }) {
       const combinaNome =
         termo === "" || normalizarTexto(carro.modelo).includes(termo);
       // Se nenhum level foi escolhido, qualquer level serve; senão, precisa ser igual.
-      const combinaLevel = level === "" || carro.level === Number(level);
-      return combinaNome && combinaLevel;
+      const combinaCategoria = categoriaSelecionada === "" || carro.categoria === categoriaSelecionada;
+      return combinaNome && combinaCategoria;
     });
-  }, [busca, level, carros]);
+  }, [busca, categoriaSelecionada, carros]);
+
+
+  const categorias = useMemo(
+    () =>
+      Array.from(new Set(carros.map((carro) => carro.categoria))).sort((a, b) =>
+        a.localeCompare(b, "pt-BR")
+      ),
+      [carros],
+  );
 
   return (
     <>
@@ -47,16 +56,17 @@ export default function TabelaCarros({ carros }: { carros: Carro[] }) {
           {/* Filtro de level: o value de cada option é enviado para o estado "level". */}
           <select
             className="select-level"
-            value={level}
-            onChange={(event) => setLevel(event.target.value)}
-            aria-label="Filtrar por level"
+            value={categoriaSelecionada}
+            onChange={(event) => setCategoriaSelecionada(event.target.value)}
+            aria-label="Filtrar por categora"
           >
-            <option value="">Todos os Levels</option>
-            {levels.map((numero) => (
-              <option key={numero} value={String(numero)}>
-                Level {numero}
+            <option value="">Todas as Categorias</option>
+            {categorias.map((categoria) => (
+              <option key={categoria} value={categoria}>
+                {categoria}
               </option>
             ))}
+            
           </select>
         </div>
       </div>
@@ -74,8 +84,9 @@ export default function TabelaCarros({ carros }: { carros: Carro[] }) {
             <thead>
               <tr>
                 <th scope="col">Modelo</th>
-                <th scope="col">Level</th>
+                <th scope="col">Categoria</th>
                 <th scope="col">Preço (R$)</th>
+                <th scope="col">Porta-Malas</th>
               </tr>
             </thead>
 
@@ -83,23 +94,20 @@ export default function TabelaCarros({ carros }: { carros: Carro[] }) {
               {filtrados.length === 0 ? (
                 // Se nada combinar com a busca, mostra uma linha de aviso.
                 <tr>
-                  <td colSpan={3} className="tabela-vazia">
+                  <td colSpan={4} className="tabela-vazia">
                     Nenhum carro encontrado
                   </td>
                 </tr>
               ) : (
-                // Para cada carro filtrado, cria uma linha <tr> com três células.
+                // Para cada carro filtrado, cria uma linha <tr> com quatro células.
                 filtrados.map((carro) => (
                   <tr key={carro.id}>
                     <td>{carro.modelo}</td>
                     <td>
-                      {carro.level !== undefined ? (
-                        <span className="level-badge">{carro.level}</span>
-                      ) : (
-                        "-"
-                      )}
+                      <span className="categoria-badge">{carro.categoria}</span>
                     </td>
                     <td className="preco">{formatarPreco(carro.valor)}</td>
+                    <td>{carro.portaMalas}</td>
                   </tr>
                 ))
               )}

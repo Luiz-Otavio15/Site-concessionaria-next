@@ -11,7 +11,7 @@ const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/$/, "");
 
 // Coloca o prefixo do site antes de caminhos locais como "/icon.png".
 // Links completos (https://...) e caminhos vazios são devolvidos sem mudança.
-export function caminhoPublico(caminho: string): string {
+export function caminhoPublico(caminho = ""): string {
   if (!caminho.startsWith("/") || caminho.startsWith("//")) {
     return caminho;
   }

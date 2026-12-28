@@ -58,31 +58,37 @@ export default function MenuHamburguer() {
       >
         <span className="menu-hamburguer-barras" aria-hidden="true" />
       </button>
-      
-      {/* Painel que abre abaixo do cabeçalho, ocupando o resto da tela. */}
-      <ul className="menu-hamburguer-itens" id="menu-hamburguer-itens">
-        {linksDoMenu.map((link, indice) => (
-          <li key={link.href}>
-            <Link
-              href={link.href}
-              prefetch={false}
-              className="menu-hamburguer-link"
-              tabIndex={aberto ? 0 : -1}
-              onClick={() => setAberto(false)}
-            >
-              {/* Número do link (01, 02, 03...) para deixar o visual organizado. */}
-              <span className="menu-hamburguer-numero" aria-hidden="true">
-                0{indice + 1}
-              </span>
-              <span className="menu-hamburguer-texto">{link.label}</span>
-              <span className="menu-hamburguer-seta" aria-hidden="true">
-                →
-              </span>
-            </Link>
-          </li>
-        ))}
-        
-      </ul>
+
+      {/* Fundo escurecido abaixo do cabeçalho; clicar nele também fecha o menu. */}
+      <div
+        className="menu-hamburguer-fundo"
+        aria-hidden="true"
+        onClick={() => setAberto(false)}
+      />
+
+      {/* Painel lateral que desliza da direita, como no site da RAM. */}
+      <div className="menu-hamburguer-painel" id="menu-hamburguer-itens">
+        <p className="menu-hamburguer-titulo">Menu</p>
+
+        <ul className="menu-hamburguer-itens">
+          {linksDoMenu.map((link) => (
+            <li key={link.href}>
+              <Link
+                href={link.href}
+                prefetch={false}
+                className="menu-hamburguer-link"
+                tabIndex={aberto ? 0 : -1}
+                onClick={() => setAberto(false)}
+              >
+                <span className="menu-hamburguer-texto">{link.label}</span>
+                <span className="menu-hamburguer-seta" aria-hidden="true">
+                  →
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
     </nav>
   );
 }
