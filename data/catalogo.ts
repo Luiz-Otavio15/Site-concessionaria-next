@@ -723,7 +723,7 @@ export const categorias: Categoria[] = [
         "valor":495990,
         "descricao":"Carro Off-Road",
         "imagem":"/carros/Off-Road/1500.png",
-        "portaMalas":"140KG",
+        "portaMalas":"150KG",
         "motor":"V8",
         "assento":5,
       },
@@ -932,9 +932,16 @@ export const categorias: Categoria[] = [
   },
 ];
 
+// Carro com o nome da categoria de onde ele veio (usado na coluna Categoria da tabela).
+export type CarroComCategoria = Carro & { categoria: string };
+
 // Todos os carros de todas as categorias em uma lista só.
-export const todosOsCarros: Carro[] = categorias.flatMap(
-  (categoria) => categoria.carros,
+export const todosOsCarros: CarroComCategoria[] = categorias.flatMap(
+  (categoria) =>
+    categoria.carros.map((carro) => ({
+      ...carro,
+      categoria: categoria.nome,
+    })),
 );
 
 // Carros que aparecem na seção "Alguns modelos" da página inicial.

@@ -17,7 +17,7 @@ export default function ListaCategorias({
           key={categoria.slug}
           href={`/carros/${categoria.slug}`}
           prefetch={false}
-          className="categoria-card"
+          className="categoria-card efeito-vidro"
         >
           <span className="categoria-card-img">
             <img

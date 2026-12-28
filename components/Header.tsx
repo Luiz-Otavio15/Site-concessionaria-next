@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import MenuHamburguer from "@/components/MenuHamburguer";
-import ThemeToggle from "@/components/ThemeToggle";
 import { caminhoPublico } from "@/lib/caminhos";
 
 // Cabeçalho do site. Ele é chamado uma vez no layout e aparece em todas as páginas.
@@ -32,7 +31,6 @@ export default function Navbar() {
 
         {/* Switch de tema e botão do menu hambúrguer no lado direito. */}
         <div className="header-acoes">
-          <ThemeToggle />
           <MenuHamburguer />
         </div>
       </header>

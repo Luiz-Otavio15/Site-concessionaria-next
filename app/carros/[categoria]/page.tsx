@@ -53,7 +53,7 @@ export default async function CategoriaPage({ params }: CategoriaPageProps) {
       {/* Topo da página: nome e foto da categoria */}
       
       
-      <div className="categoria-destaque">
+      <div className="categoria-destaque efeito-vidro">
         <h1 className="categoria-titulo">{dados.nome}</h1>
         <img
           src={caminhoPublico(dados.imagem)}
