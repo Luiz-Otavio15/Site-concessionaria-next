@@ -21,19 +21,15 @@ export default function Home() {
       <section className="descricao" id="descricao">
         <h2>Descrição</h2>
         <p>
-          A Street motors concessionária especializada em carros novos,
-          criada para atender todos os perfis de motoristas. Desde modelos
-          ideais para iniciantes, passando pelos intermediários, até máquinas
-          esportivas e superesportivas, nossa missão é oferecer desempenho,
-          conforto e estilo em cada escolha. Aqui, cada carro representa mais do
-          que um meio de transporte é o início de novas conquistas e
-          experiências sobre quatro rodas.
+          Mais um ano chega ao fim, e a Street Motors agradece a você que fez parte do nosso caminho em 2026. Cada visita, cada conversa e cada chave entregue ajudaram a construir a nossa história.
+          Que 2027 venha com estradas abertas, novos destinos e muitas conquistas. E, se entre os seus planos estiver um carro novo, estaremos prontos para acelerar esse sonho com você.
+          <br />
+          Boas festas e um feliz Ano Novo!
+          <br />
+          Equipe Street Motors
         </p>
         <div className="frases">
-          <p>“O carro certo não muda apenas seu trajeto, muda sua história.”</p>
-          <p>
-            “Grandes sonhos começam com a coragem de pisar no acelerador.”
-          </p>
+          
         </div>
       </section>
 
