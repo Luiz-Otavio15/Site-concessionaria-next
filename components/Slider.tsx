@@ -7,9 +7,10 @@ import { caminhoPublico } from "@/lib/caminhos";
 // Os arquivos ficam em public/banners/ e são acessados começando com "/".
 // Para adicionar outro banner, basta copiar uma linha e trocar os dados.
 const banners = [
-  {src:"/banners/Screenshot_1.png", alt: "DriveCrew 1"},
-  {src:"/banners/Screenshot_103.png", alt: "DriveCrew 2"},
-  {src:"/banners/Rasteira_BM_1.png", alt: "DriveCrew 3"},
+  {src:"/banners/Screenshot_1.png", alt: "StreetMotors1"},
+  {src:"/banners/Screenshot_103.png", alt: "StreetMotors2"},
+  {src:"/banners/Rasteira_BM_1.png", alt: "StreetMotors3"},
+  {src:"/banners/Screenshot_7.png", alt: "StreetMotors4"},
 
   
 ];

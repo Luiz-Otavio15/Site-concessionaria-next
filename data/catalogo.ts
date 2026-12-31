@@ -60,6 +60,7 @@ export type Categoria = {
 // Lista principal do site.
 // Cada objeto aqui é uma categoria, e dentro dela fica a lista "carros".
 export const categorias: Categoria[] = [
+  // Sedans
   {
     "slug": "sedans",
     "nome": "Sedans",
@@ -207,6 +208,7 @@ export const categorias: Categoria[] = [
       },
     ]
   },
+  // Coupe
   {
     "slug":"coupe",
     "nome":"Coupe",
@@ -244,6 +246,7 @@ export const categorias: Categoria[] = [
       },
     ]
   },
+  // Compactos
   {
     "slug": "compactos",
     "nome": "Compactos",
@@ -276,7 +279,7 @@ export const categorias: Categoria[] = [
         "descricao":"Carro Compacto",
         "imagem":"/carros/Compactos/Cupra.png",
         "portaMalas":"38KG",
-        "motor":"I6",
+        "motor":"I4",
         "assento":5
       },
       {
@@ -451,6 +454,7 @@ export const categorias: Categoria[] = [
       },
     ]
   },
+  // Esportivos
   {
     "slug":"esportivos",
     "nome":"Esportivos",
@@ -577,7 +581,9 @@ export const categorias: Categoria[] = [
         "assento":5,
       }
     ]
+  
   },
+  // Muscle
   {
     "slug":"muscle",
     "nome":"Muscle",
@@ -594,7 +600,9 @@ export const categorias: Categoria[] = [
         "assento":4,
       },
     ]
+  
   },
+  // Suv
   {
     "slug":"suv",
     "nome":"Suv",
@@ -617,7 +625,7 @@ export const categorias: Categoria[] = [
         "descricao":"Carro Suv",
         "imagem":"/carros/SUV/Nivus_2024.png",
         "portaMalas":"41KG",
-        "motor":"I4",
+        "motor":"I3",
         "assento":5,
       },
       {
@@ -627,7 +635,7 @@ export const categorias: Categoria[] = [
         "descricao":"Carro Suv",
         "imagem":"/carros/SUV/Tera.png",
         "portaMalas":"44KG",
-        "motor":"I4",
+        "motor":"I3",
         "assento":5,
       },
       {
@@ -647,11 +655,12 @@ export const categorias: Categoria[] = [
         "descricao":"Carro Suv",
         "imagem":"/carros/SUV/Velar_P400.png",
         "portaMalas":"62KG",
-        "motor":"I4",
+        "motor":"I6",
         "assento":5,
       },
     ]
   },
+  // Off-Road
   {
     "slug":"offroad",
     "nome":"Off-Road",
@@ -714,7 +723,7 @@ export const categorias: Categoria[] = [
         "descricao":"Carro Off-Road",
         "imagem":"/carros/Off-Road/Montana.png",
         "portaMalas":"90KG",
-        "motor":"I4",
+        "motor":"I3",
         "assento":2,
       },
       {
@@ -749,6 +758,7 @@ export const categorias: Categoria[] = [
       },
     ]
   },
+  // SuperSport
   {
     "slug":"supersport",
     "nome":"Super Sport",
@@ -776,6 +786,7 @@ export const categorias: Categoria[] = [
       },
     ]
   },
+  // Utilitarios
   {
     "slug":"utilitarios",
     "nome":"Utilitarios",
@@ -793,6 +804,7 @@ export const categorias: Categoria[] = [
       },
     ]
   },
+  // Caminhões
   {
     "slug":"caminhao",
     "nome":"Caminhões",
